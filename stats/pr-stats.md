@@ -1,6 +1,6 @@
 # Open and merged PRs by task labels
 
-_as of 2026-12-01T11:06:45.405Z UTC_
+_as of 2026-12-02T17:45:47.678Z UTC_
 
 PR reference legend:
  - #xxx o -- PR is yet open 
